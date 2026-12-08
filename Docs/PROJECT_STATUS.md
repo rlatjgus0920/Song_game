@@ -22,7 +22,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File Tools\Invoke-Unity.ps1 -Task
 - Windows 빌드, 사용자 직접 키보드 조작은 아직 확인 안 함.
 
 ## GitHub
-- 비공개 저장소: https://github.com/rlatjgus0920/Song_game, main. 첫 커밋(README, .gitignore)을 2026-12-08 사용자 승인으로 푸시. 환경 복사분은 아직 푸시 안 함.
+- 비공개 저장소: https://github.com/rlatjgus0920/Song_game, main. 첫 커밋(README, .gitignore)을 2026-12-08 사용자 승인으로 푸시. 환경 복사분(c2f8240)도 같은 날 사용자 승인으로 푸시.
 
 ## 다음 작업
 1. 사용자와 Song_game 게임 콘셉트를 정해 Docs/GAME_DESIGN.md에 기록.
