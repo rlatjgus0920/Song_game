@@ -1,0 +1,8 @@
+﻿.vs/
+.vscode/*.log
+.venv/
+__pycache__/
+*.log
+.env
+.claude/settings.local.json
+
