@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "openai.chatgpt",
+    "anthropic.claude-code",
+    "visualstudiotoolsforunity.vstuc",
+    "ms-python.python",
+    "charliermarsh.ruff"
+  ]
+}
